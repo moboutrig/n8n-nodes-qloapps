@@ -27,3 +27,4 @@
 {"level":"info","ts":1754541434.964146,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
 {"level":"info","ts":1754541436.533659,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
 {"level":"info","ts":1754541438.5886362,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754542738.8511753,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
