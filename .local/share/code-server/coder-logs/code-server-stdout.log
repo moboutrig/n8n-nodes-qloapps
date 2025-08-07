@@ -1,0 +1,8 @@
+[2025-08-07T04:28:48.056Z] info  code-server 4.102.3 6f3d0a7e5ae5f6623e1963e96adabc3287386006
+[2025-08-07T04:28:48.065Z] info  Using user-data-dir /home/ubuntu/.local/share/code-server
+[2025-08-07T04:28:48.080Z] info  Using config file /home/ubuntu/.config/code-server/config.yaml
+[2025-08-07T04:28:48.080Z] info  HTTP server listening on http://0.0.0.0:8329/
+[2025-08-07T04:28:48.081Z] info    - Authentication is enabled
+[2025-08-07T04:28:48.081Z] info      - Using password from /home/ubuntu/.config/code-server/config.yaml
+[2025-08-07T04:28:48.081Z] info    - Not serving HTTPS
+[2025-08-07T04:28:48.081Z] info  Session server listening on /home/ubuntu/.local/share/code-server/code-server-ipc.sock

@@ -1,0 +1,29 @@
+{"level":"info","ts":1754540926.8338633,"caller":"cmd/pull.go:12","msg":"Pulling state from remote storage"}
+{"level":"info","ts":1754540926.8341765,"caller":"cmd/pull.go:16","msg":"Pull is not allowed, waiting for config change"}
+{"level":"warn","ts":1754540926.8360999,"caller":"utils/utils.go:23","msg":"Failed to fetch CDP WebSocket URL, will retry","error":"Get \"http://localhost:9222/json/version\": dial tcp [::1]:9222: connect: connection refused"}
+{"level":"warn","ts":1754540927.33718,"caller":"utils/utils.go:23","msg":"Failed to fetch CDP WebSocket URL, will retry","error":"Get \"http://localhost:9222/json/version\": dial tcp [::1]:9222: connect: connection refused"}
+{"level":"warn","ts":1754540927.838364,"caller":"utils/utils.go:23","msg":"Failed to fetch CDP WebSocket URL, will retry","error":"Get \"http://localhost:9222/json/version\": dial tcp [::1]:9222: connect: connection refused"}
+{"level":"warn","ts":1754540928.3395798,"caller":"utils/utils.go:23","msg":"Failed to fetch CDP WebSocket URL, will retry","error":"Get \"http://localhost:9222/json/version\": dial tcp [::1]:9222: connect: connection refused"}
+{"level":"warn","ts":1754540928.8409493,"caller":"utils/utils.go:23","msg":"Failed to fetch CDP WebSocket URL, will retry","error":"Get \"http://localhost:9222/json/version\": dial tcp [::1]:9222: connect: connection refused"}
+{"level":"warn","ts":1754540929.3433642,"caller":"utils/utils.go:23","msg":"Failed to fetch CDP WebSocket URL, will retry","error":"Get \"http://localhost:9222/json/version\": dial tcp [::1]:9222: connect: connection refused"}
+{"level":"info","ts":1754540930.0854695,"caller":"watcher/cdp_watcher.go:99","msg":"Watching targets"}
+{"level":"info","ts":1754540930.245168,"caller":"watcher/cdp_watcher.go:117","msg":"Initial target found","targetID":"E13E8D447C695FF681122DED6868B852"}
+{"level":"info","ts":1754540930.2480388,"caller":"watcher/cdp_watcher.go:143","msg":"Target info changed","targetID":"E13E8D447C695FF681122DED6868B852"}
+{"level":"info","ts":1754540932.252391,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754540938.1791742,"caller":"watcher/cdp_watcher.go:143","msg":"Target info changed","targetID":"E332C9BC94A931EEF75E13E14F10AA12"}
+{"level":"info","ts":1754540938.260691,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754540939.2623985,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754540940.265753,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754540940.929795,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754540941.2682426,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754540942.0498772,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754540943.1521938,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754540945.4792783,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754541431.5533237,"caller":"watcher/cdp_watcher.go:143","msg":"Target info changed","targetID":"E332C9BC94A931EEF75E13E14F10AA12"}
+{"level":"info","ts":1754541431.9601047,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754541432.9612036,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754541433.963201,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754541434.2415783,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754541434.964146,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754541436.533659,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
+{"level":"info","ts":1754541438.5886362,"caller":"cmd/run.go:71","msg":"Put is not allowed"}
